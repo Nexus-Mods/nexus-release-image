@@ -1,0 +1,6 @@
+test-shellcheck:
+  stage: test
+  image: koalaman/shellcheck-alpine
+  needs: []
+  script:
+    - shellcheck src/release.sh
