@@ -4,3 +4,4 @@ test-shellcheck:
   needs: []
   script:
     - shellcheck src/release.sh
+    - shellcheck src/npm-publish.sh
