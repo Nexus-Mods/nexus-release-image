@@ -4,9 +4,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends git-core ca-cer
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
-USER node
-
 RUN npm i -g standard-version
+
+USER node
 
 RUN git config --global user.email "ci-versioning@nexusmods.com"
 RUN git config --global user.name "git"
