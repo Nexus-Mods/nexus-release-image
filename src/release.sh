@@ -23,6 +23,11 @@ while :; do
       git push origin "$TAG"
       exit
       ;;
+    -a|--run-all-pipelines)
+      # Push both together without skipping the CI job
+      git push --follow-tags
+      exit
+      ;;
     --)
       # End of options
       shift
