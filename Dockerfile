@@ -5,6 +5,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends git-core ca-cer
     && rm -rf /var/lib/apt/lists/*
 
 RUN npm i -g standard-version
+RUN npm i -g yaml
 
 USER node
 
