@@ -6,6 +6,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends git-core ca-cer
 
 RUN npm i -g standard-version
 RUN npm i -g yaml
+RUN npm i -g standard-version-updater-yaml
 
 USER node
 
