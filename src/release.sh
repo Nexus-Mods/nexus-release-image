@@ -7,7 +7,7 @@ git clone "git@gitlab.nexdev.uk:$CI_PROJECT_PATH.git"  -q > /dev/null
 
 echo "Running standard version"
 cd "$CI_PROJECT_NAME"
-standard-version \
+NODE_PATH=$(npm root -g) standard-version \
     --commitUrlFormat "https://gitlab.nexdev.uk/$CI_PROJECT_PATH/-/commit/{{hash}}" \
     --compareUrlFormat "https://gitlab.nexdev.uk/$CI_PROJECT_PATH/-/compare/{{previousTag}}...{{currentTag}}" \
     --issueUrlFormat "https://gitlab.nexdev.uk/$CI_PROJECT_PATH/-/issues/{{id}}"
