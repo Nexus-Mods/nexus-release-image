@@ -3,7 +3,7 @@
 ssh git@gitlab.nexdev.uk
 
 echo "Cloning 'git@gitlab.nexdev.uk:$CI_PROJECT_PATH.git'"
-git clone "git@gitlab.nexdev.uk:$CI_PROJECT_PATH.git"  -q > /dev/null
+git clone -q -b "$CI_COMMIT_REF_NAME" "git@gitlab.nexdev.uk:$CI_PROJECT_PATH.git" > /dev/null
 
 echo "Running standard version"
 cd "$CI_PROJECT_NAME"
